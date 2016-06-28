@@ -2,7 +2,7 @@ Here is a basic usage manual for WinHue.
 
 ### **BASIC ACTIONS**
 
-Turning on a light or a group :
+**Turning on a light or a group :**
 
 Simply double click on the light or group and it will send the command to the bridge to turn on or off the light. If the light is on it will send the off command and vice-versa.
 Changing color, brightness etc...
