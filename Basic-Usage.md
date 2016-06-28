@@ -1,6 +1,6 @@
 Here is a basic usage manual for WinHue.
 
-**BASIC ACTIONS**
+### **BASIC ACTIONS**
 
 Turning on a light or a group :
 
@@ -24,7 +24,7 @@ in order to create a schedule, you first need click a light or a group in the ma
 
 Under the mood button is located a drop down menu. Simply click on the mood you want to edit and it will open the mood editor with the mood you want to alter.
 
-**ADVANCED ACTIONS**
+### **ADVANCED ACTIONS**
 
 **Creating a rule**
 
@@ -34,7 +34,7 @@ Creating a rule might be one of the most complex action done in WinHue if you do
 
 Creating a sensor can also be complicated. You need to find what type of sensor you might need and it's url. A sensor does not simply sense anything by itself. You need to update it yourself. For example if you create a temperature sensor and want to monitor the exterior temperature you will need an outside server that will send the temperature to the sensor. When the bridge sense that the sensor has been updated it will act accordingly. Other than that it's pretty straight forward.
 
-**OTHER ACTIONS**
+### **OTHER ACTIONS**
 
 **Bridge firmware Update**
 
@@ -48,7 +48,7 @@ clicking on the Search for Bridge update will force the bridge to do a search fo
 
 Click the Search for new lights button will put the bridge into light searching mode for 1 minute. The application will then refresh itself with the new lights. you might also want to do a manual refresh of the view with the button.
 
-**TIPS AND HELP**
+### **TIPS AND HELP**
 
 You're trying to send a command but the lights or group etc. is not reacting what's wrong ?
 
