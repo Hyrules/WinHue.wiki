@@ -20,10 +20,6 @@ you can also identify a group or light and apply moods.
 
 in order to create a schedule, you first need click a light or a group in the main view. The button will enable once this is done and you will be able to enter the parameters for the schedule.
 
-**Edit a mood**
-
-Under the mood button is located a drop down menu. Simply click on the mood you want to edit and it will open the mood editor with the mood you want to alter.
-
 ### **ADVANCED ACTIONS**
 
 **Creating a rule**
