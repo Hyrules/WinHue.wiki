@@ -1,3 +1,5 @@
+[DEPRECATED IN VERSION BETA 25]
+
 Creating a light file is quite simple with the new system. Here is an example for the philips hue bulb :
 
    {
