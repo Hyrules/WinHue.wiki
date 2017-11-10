@@ -10,7 +10,6 @@ Sending command to the bridge required that you use the ID of the element you wa
 --light=VALUE          Select the light mode.
 --group=VALUE          Select the group mode.
 --schedule=VALUE       Select the schedule mode.
---scene=VALUE          Select the scene mode. (eg:--scene=c:\myscene.scn)
 --bridge               Select the bridge mode.
 --create_group         Create a new group.
 --listlights           List the available lights
