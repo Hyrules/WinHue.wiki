@@ -2,12 +2,14 @@ Usage: whc.exe -flags
 
 You must have done the pairing with WinHue at least once before using this command.
 
+Sending command to the bridge required that you use the ID of the element you want to chage an not the name.
+
 **General Options:**
 
 -h, --help             Show options and exit
 --light=VALUE          Select the light mode.
 --group=VALUE          Select the group mode.
---schedule=VALUE       Select the schedule mode.(not functionnal)
+--schedule=VALUE       Select the schedule mode.
 --scene=VALUE          Select the scene mode. (eg:--scene=c:\myscene.scn)
 --bridge               Select the bridge mode.
 --create_group         Create a new group.
@@ -24,6 +26,12 @@ You must have done the pairing with WinHue at least once before using this comma
 --effect=VALUE         Select the effect to apply to the group : none or colorloop
 --alert=VALUE          The alert effect is a temporary change to the bulb state. Options are : none , select, lselect
 --rename=VALUE         Rename the selected light
+--bri_inc=VALUE        Incrementor for the brightness -254 to 254.
+--hue_inc=VALUE        Incrementor for the hue -65535 to 65534.
+--sat_inc=VALUE        Incrementor for the saturation -254 to 254.
+--ct_inc=VALUE         Incrementor for the color temperature -65534 to 65534
+--x_inc=VALUE          Incrementor for the X color space -0.5 to 0.5
+--y_inc=VALUE          Incrementor for the Y color space -0.5 to 0.5
 
 **Options for group mode :**
 
@@ -35,6 +43,12 @@ You must have done the pairing with WinHue at least once before using this comma
 --alert=VALUE          The alert effect is a temporary change to the bulb state. Options are : none , select, lselect
 --effect=VALUE         Select the effect to apply to the group : none or colorloop.
 --delete               Delete the selected group.
+--bri_inc=VALUE        Incrementor for the brightness -254 to 254.
+--hue_inc=VALUE        Incrementor for the hue -65535 to 65534.
+--sat_inc=VALUE        Incrementor for the saturation -254 to 254.
+--ct_inc=VALUE         Incrementor for the color temperature -65534 to 65534
+--x_inc=VALUE          Incrementor for the X color space -0.5 to 0.5
+--y_inc=VALUE          Incrementor for the Y color space -0.5 to 0.5
 
 **Options for create_group mode :**
 
