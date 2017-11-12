@@ -1,6 +1,6 @@
 When you create a rule with a sensor that has one or more button event refer to theses codes :
 
-Button	Action	Dimmer Button
+Button | Action | Dimmer Button
 1000	INITIAL_PRESS	Button 1 (ON)
 1001	HOLD
 1002	SHORT_RELEASED
