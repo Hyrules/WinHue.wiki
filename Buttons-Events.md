@@ -9,7 +9,7 @@ Button id | Tap Button
 17 |	Button 3
 18 |	Button 4
 
-**Hue Dimmer buttons events : **
+**Hue Dimmer buttons events :**
 
 Button | Action | Dimmer Button
 -------|--------|--------------
