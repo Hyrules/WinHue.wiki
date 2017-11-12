@@ -4,7 +4,7 @@ When you create a rule with a sensor that has one or more button event refer to 
 
 Button id | Tap Button
 ----------|------------
-34 |	Button 1
+34 |	Button 1 (whole button)
 16 |	Button 2
 17 |	Button 3
 18 |	Button 4
