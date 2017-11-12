@@ -1,14 +1,15 @@
 When you create a rule with a sensor that has one or more button event refer to theses codes :
 
-Hue Tap button events : 
+**Hue Tap button events :** 
 
 Button id | Tap Button
+----------|------------
 34 |	Button 1
 16 |	Button 2
 17 |	Button 3
 18 |	Button 4
 
-Hue Dimmer buttons events : 
+**Hue Dimmer buttons events : **
 
 Button | Action | Dimmer Button
 -------|--------|--------------
