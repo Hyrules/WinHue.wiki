@@ -20,20 +20,22 @@ Flags            |    Description
 
 **Options for light mode :**
 
---on=VALUE             Select the state value true/false
---hue=VALUE            Select the color value from 0 to 65535
---sat=VALUE            Select the saturation value from 0 to 255.
---bri=VALUE            Select the brightness value from 0 to 255.
---tt=VALUE             Set the transition time for the actual command in multiple of 100ms
---effect=VALUE         Select the effect to apply to the group : none or colorloop
---alert=VALUE          The alert effect is a temporary change to the bulb state. Options are : none , select, lselect
---rename=VALUE         Rename the selected light
---bri_inc=VALUE        Incrementor for the brightness -254 to 254.
---hue_inc=VALUE        Incrementor for the hue -65535 to 65534.
---sat_inc=VALUE        Incrementor for the saturation -254 to 254.
---ct_inc=VALUE         Incrementor for the color temperature -65534 to 65534
---x_inc=VALUE          Incrementor for the X color space -0.5 to 0.5
---y_inc=VALUE          Incrementor for the Y color space -0.5 to 0.5
+Flags             |    Description
+------------------|-----------------------------------
+--on=VALUE        |     Select the state value true/false
+--hue=VALUE       |     Select the color value from 0 to 65535
+--sat=VALUE       |     Select the saturation value from 0 to 255.
+--bri=VALUE       |     Select the brightness value from 0 to 255.
+--tt=VALUE        |     Set the transition time for the actual command in multiple of 100ms
+--effect=VALUE    |     Select the effect to apply to the group : none or colorloop
+--alert=VALUE     |     The alert effect is a temporary change to the bulb state. Options are : none , select, lselect
+--rename=VALUE    |     Rename the selected light
+--bri_inc=VALUE   |     Incrementor for the brightness -254 to 254.
+--hue_inc=VALUE   |     Incrementor for the hue -65535 to 65534.
+--sat_inc=VALUE   |     Incrementor for the saturation -254 to 254.
+--ct_inc=VALUE    |     Incrementor for the color temperature -65534 to 65534
+--x_inc=VALUE     |     Incrementor for the X color space -0.5 to 0.5
+--y_inc=VALUE     |     Incrementor for the Y color space -0.5 to 0.5
 
 **Options for group mode :**
 
