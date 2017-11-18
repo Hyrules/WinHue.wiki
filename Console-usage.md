@@ -5,6 +5,7 @@ You must have done the pairing with WinHue at least once before using this comma
 Sending command to the bridge required that you use the ID of the element you want to chage an not the name.
 
 **General Options:**
+
 Flags            |    Description
 -----------------|---------------------------
 -h, --help       |     Show options and exit
