@@ -5,16 +5,17 @@ You must have done the pairing with WinHue at least once before using this comma
 Sending command to the bridge required that you use the ID of the element you want to chage an not the name.
 
 **General Options:**
-
--h, --help             Show options and exit
--l, --light=ID        Select the light mode.
--g, --group=ID        Select the group mode.
--sn,--scene=ID        Select the scene mode.
--sc,--sensor=ID       Select the sensor mode.
---bridge               Select the bridge mode.
---create_group         Create a new group.
---listlights           List the available lights
---listgroups           List the available groups
+Flags            |    Description
+-----------------|---------------------------
+-h, --help       |     Show options and exit
+-l, --light=ID   |     Select the light mode.
+-g, --group=ID   |     Select the group mode.
+-sn,--scene=ID   |     Select the scene mode.
+-sc,--sensor=ID  |     Select the sensor mode.
+--bridge         |      Select the bridge mode.
+--create_group   |      Create a new group.
+--listlights     |      List the available lights
+--listgroups     |      List the available groups
 
 **Options for light mode :**
 
