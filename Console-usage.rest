@@ -7,9 +7,9 @@ Sending command to the bridge required that you use the ID of the element you wa
 **General Options:**
 
 -h, --help             Show options and exit
---light=VALUE          Select the light mode.
---group=VALUE          Select the group mode.
---schedule=VALUE       Select the schedule mode.
+--light=ID             Select the light mode.
+--group=ID             Select the group mode.
+--schedule=ID          Select the schedule mode.
 --bridge               Select the bridge mode.
 --create_group         Create a new group.
 --listlights           List the available lights
