@@ -2,7 +2,7 @@ Usage: whc.exe -flags
 
 You must have done the pairing with WinHue at least once before using this command.
 
-**Sending command to the bridge required that you use the ID of the element you want to change an not the name.**
+**Sending command to the bridge required that you use the ID of the element you want to change and not the name.**
 
 **General Options:**
 
