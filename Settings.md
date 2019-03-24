@@ -34,5 +34,7 @@ Wrap Text | Will wrap the text and make all object the same size.
 Show hidden scenes | Will show scenes that start by HIDDEN.
 Show Floor Plan Tab | Will show the floor plan tab in the main windows.
 
-
+Theme | Description 
+------|------------
+Theme is not working yet.
 
